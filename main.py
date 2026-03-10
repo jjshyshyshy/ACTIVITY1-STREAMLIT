@@ -18,7 +18,7 @@ page = st.sidebar.radio("Go to", ["Home", "Report Animal", "Adopt", "Statistics"
 st.sidebar.divider()
 st.sidebar.header("Settings")
 theme_color = st.sidebar.color_picker("App Accent Color", "#ff4b4b")
-show_tips = st.sidebar.checkbox("Show rescue tips", True)
+
 
 # HOME PAGE
 if page == "Home":
@@ -169,5 +169,4 @@ elif page == "About":
         "give the community a clearer picture of animal welfare concerns within Pasig City."
     )
 
-    if show_tips:
-        st.sidebar.info("💡 **Quick Tip:** Detailed descriptions in your report help rescuers bring the right equipment (like crates or first aid).")
+    
